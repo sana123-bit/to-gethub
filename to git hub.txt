@@ -1,0 +1,36 @@
+
+git config --global user.name "sana nassar"
+git config --global user.email "sananassar961@gmail.com"
+
+
+git init
+git remote add origin https://github.com/sana123-bit/to-gethub.git
+
+
+git add .
+git commit -m "Initial commit"
+
+
+git branch -M main
+
+
+git push -u origin main
+
+
+for paste in get bash windows v
+---------------------------------------------------------------
+
+explain:
+
+git init  // this comman creates .git folder bfot feha el files
+
+git remote add https://github.com/sana123-bit/wedding-invitation-  // hon lwen 3m nb3t
+
+git add . // hon mn3mal add lal files tb3ol project
+
+git commit -m "mslan sana version 1 and the only one XD" // hon fene 7ot note krmal kza versions
+
+git branch -M main // hon eno hny main files
+
+git push -u origin main // hon b3ml confirm eno 3l akid bdy b3ton 3l github.
+
